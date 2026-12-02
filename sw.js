@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eng-nature-v3';
+const CACHE = 'eng-nature-v4';
 const CACHE_PREFIX = 'eng-nature-';   // 같은 주소의 다른 앱 캐시는 건드리지 않는다
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -14,6 +14,7 @@ const FILES = [
  
  
   'images/elephant.webp',
+  'images/rabbit-sleepy.webp',
   'images/flower.webp',
   'images/fourleafclover.webp', 'images/frog.webp', 'images/girl.webp', 'images/goggles.webp',
   'images/ice.webp',
